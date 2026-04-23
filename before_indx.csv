@@ -1,0 +1,16 @@
+query_id,query_name,benchmark_tag,measured_runs,min_exec_ms,median_exec_ms,avg_exec_ms,p95_exec_ms,max_exec_ms,avg_planning_ms
+1,Players by country and season,before_indexes,5,0.227,0.424,0.394,0.486,0.5,0.487
+2,Top 10 run scorers in season,before_indexes,5,0.166,0.17,0.178,0.207,0.216,0.15
+3,Top 10 wicket takers in season,before_indexes,5,0.347,0.362,0.39,0.475,0.497,0.716
+4,Player performance across seasons,before_indexes,5,0.093,0.183,0.149,0.186,0.187,0.137
+5,Players in specific team-season,before_indexes,5,0.252,0.261,0.34,0.587,0.668,0.256
+6,Matches by venue and date range,before_indexes,5,0.093,0.094,0.095,0.098,0.099,0.125
+7,Winning matches for selected teams,before_indexes,5,0.09,0.171,0.153,0.22,0.23,0.285
+8,Aggressive batsmen,before_indexes,5,0.174,0.193,0.193,0.213,0.217,0.153
+9,Coaches and team history,before_indexes,5,0.117,0.198,0.228,0.431,0.483,0.335
+10,Team sponsorship details,before_indexes,5,0.109,0.115,0.151,0.226,0.237,0.273
+11,Stadium utilization analysis,before_indexes,5,0.229,0.32,0.34,0.481,0.519,0.437
+12,Complex multi-table match analysis,before_indexes,5,0.572,0.644,1.006,2.187,2.571,4.717
+13,IPL champions and season stats,before_indexes,5,0.553,0.565,0.568,0.584,0.584,0.574
+14,Umpire assignment analysis,before_indexes,5,1.031,1.065,1.47,2.646,3.004,0.517
+15,Player market value trend,before_indexes,5,1.325,1.371,1.358,1.384,1.386,0.293

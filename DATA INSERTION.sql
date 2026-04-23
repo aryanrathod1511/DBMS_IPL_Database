@@ -526,4 +526,258 @@ INSERT INTO played VALUES
 ('2022021','RR',176,7,3,9,'0');
 
 
+INSERT INTO Players VALUES
+('00067','Ruturaj Gaikwad','India','1997-01-31','Batsman',135.53,'right-arm offbreak','right-handed'),
+('00068','Yashasvi Jaiswal','India','2001-12-28','Batsman',147.31,NULL,'left-handed'),
+('00069','Rinku Singh','India','1997-10-12','Batsman',142.65,'right-arm offbreak','left-handed'),
+('00070','Arshdeep Singh','India','1999-02-05','Bowler',103.22,'left-arm fast-medium','left-handed'),
+('00071','Shreyas Iyer','India','1994-12-06','Batsman',129.84,'right-arm legbreak','right-handed'),
+('00072','Rishabh Pant','India','1997-10-04','Wicketkeeper',147.97,NULL,'left-handed'),
+('00073','KL Rahul','India','1992-04-18','Wicketkeeper',134.12,NULL,'right-handed'),
+('00074','Axar Patel','India','1994-01-20','All-rounder',129.18,'left-arm orthodox','left-handed'),
+('00075','Kuldeep Sen','India','1996-10-22','Bowler',118.45,'right-arm fast','right-handed'),
+('00076','Avesh Khan','India','1996-12-13','Bowler',114.63,'right-arm fast-medium','right-handed'),
+('00077','Prasidh Krishna','India','1996-02-19','Bowler',106.38,'right-arm fast-medium','right-handed'),
+('00078','Mayank Agarwal','India','1991-02-16','Batsman',131.07,'right-arm offbreak','right-handed'),
+('00079','Washington Sundar','India','1999-10-05','All-rounder',121.45,'right-arm offbreak','left-handed'),
+('00080','Harshal Patel','India','1990-11-23','Bowler',130.88,'right-arm medium-fast','right-handed'),
+('00081','Bhuvneshwar Kumar','India','1990-02-05','Bowler',98.74,'right-arm fast-medium','right-handed'),
+('00082','T Natarajan','India','1991-04-04','Bowler',95.66,'left-arm fast-medium','left-handed'),
+('00083','Umran Malik','India','1999-11-22','Bowler',112.09,'right-arm fast','right-handed'),
+('00084','Rahul Tripathi','India','1991-03-02','Batsman',139.02,'right-arm medium','right-handed'),
+('00085','Abhishek Sharma','India','2000-09-04','All-rounder',136.11,'left-arm orthodox','left-handed'),
+('00086','Heinrich Klaasen','South Africa','1991-07-30','Wicketkeeper',151.86,NULL,'right-handed'),
+('00087','Phil Salt','England','1996-08-28','Wicketkeeper',149.24,NULL,'right-handed'),
+('00088','Liam Livingstone','England','1993-08-04','All-rounder',162.39,'right-arm legbreak','right-handed'),
+('00089','Sam Curran','England','1998-06-03','All-rounder',141.72,'left-arm fast-medium','left-handed'),
+('00090','Jonny Bairstow','England','1989-09-26','Wicketkeeper',142.95,NULL,'right-handed'),
+('00091','Shikhar Dhawan','India','1985-12-05','Batsman',127.61,'right-arm offbreak','left-handed'),
+('00092','Jitesh Sharma','India','1993-10-22','Wicketkeeper',146.17,NULL,'right-handed'),
+('00093','Mukesh Kumar','India','1993-10-12','Bowler',102.43,'right-arm fast-medium','right-handed'),
+('00094','Khaleel Ahmed','India','1997-12-05','Bowler',101.37,'left-arm fast-medium','left-handed'),
+('00095','Ishant Sharma','India','1988-09-02','Bowler',92.18,'right-arm fast-medium','right-handed'),
+('00096','Anrich Nortje','South Africa','1993-11-16','Bowler',104.26,'right-arm fast','right-handed'),
+('00097','Mitchell Marsh','Australia','1991-10-20','All-rounder',138.73,'right-arm medium-fast','right-handed'),
+('00098','Tristan Stubbs','South Africa','2000-08-14','Batsman',158.22,'right-arm offbreak','right-handed'),
+('00099','Marcus Stoinis','Australia','1989-08-16','All-rounder',142.63,'right-arm medium-fast','right-handed'),
+('00100','Nicholas Pooran','West Indies','1995-10-02','Wicketkeeper',156.04,NULL,'left-handed'),
+('00101','Krunal Singh Raghuvanshi','India','2004-06-05','Batsman',137.14,'right-arm offbreak','left-handed'),
+('00102','Ravi Bishnoi','India','2000-09-05','Bowler',89.11,'right-arm legbreak','right-handed'),
+('00103','Noor Ahmad','Afghanistan','2005-01-03','Bowler',91.45,'left-arm chinaman','right-handed'),
+('00104','Matheesha Pathirana','Sri Lanka','2002-12-18','Bowler',109.94,'right-arm fast','right-handed'),
+('00105','Tushar Deshpande','India','1995-05-15','Bowler',108.31,'right-arm fast-medium','right-handed'),
+('00106','Naveen-ul-Haq','Afghanistan','1999-09-23','Bowler',115.28,'right-arm fast-medium','right-handed'),
+('00107','Gerald Coetzee','South Africa','2000-10-02','Bowler',121.73,'right-arm fast','right-handed'),
+('00108','Tim Southee','New Zealand','1988-12-11','Bowler',114.41,'right-arm fast-medium','right-handed'),
+('00109','Devon Conway','New Zealand','1991-07-08','Batsman',140.62,'right-arm medium','left-handed'),
+('00110','Rahmanullah Gurbaz','Afghanistan','2001-11-28','Wicketkeeper',145.89,NULL,'right-handed'),
+('00111','Maheesh Theekshana','Sri Lanka','2000-08-01','Bowler',92.76,'right-arm offbreak','right-handed'),
+('00112','Sai Sudharsan','India','2001-10-15','Batsman',136.54,'right-arm legbreak','left-handed'),
+('00113','Shivam Dube','India','1993-06-26','All-rounder',146.28,'right-arm medium','left-handed'),
+('00114','Tilak Varma','India','2002-11-08','Batsman',139.43,'right-arm offbreak','left-handed'),
+('00115','Nehal Wadhera','India','2000-09-04','Batsman',132.18,'right-arm legbreak','left-handed'),
+('00116','Piyush Chawla','India','1988-12-24','Bowler',111.27,'right-arm legbreak','left-handed'),
+('00117','Mohsin Khan','India','1998-07-15','Bowler',97.66,'left-arm fast-medium','left-handed'),
+('00118','Harpreet Brar','India','1995-09-16','All-rounder',120.07,'left-arm orthodox','left-handed'),
+('00119','Yash Thakur','India','1998-12-28','Bowler',104.13,'right-arm fast-medium','right-handed'),
+('00120','Naman Dhir','India','1999-12-31','Batsman',134.88,'right-arm offbreak','right-handed');
+
+INSERT INTO Umpire VALUES
+('00011','Nand Kishore',11,'India'),
+('00012','Sai Darshan Kumar',8,'India'),
+('00013','K N Ananthapadmanabhan',16,'India'),
+('00014','Michael Gough',21,'England'),
+('00015','Richard Illingworth',24,'England'),
+('00016','Marais Erasmus',26,'South Africa'),
+('00017','Chris Gaffaney',19,'New Zealand'),
+('00018','Rod Tucker',22,'Australia'),
+('00019','Bruce Oxenford',18,'Australia'),
+('00020','Anisur Rahman',7,'Bangladesh');
+
+INSERT INTO HeadCoach VALUES
+('10113','Ricky Ponting',12,'1974-12-19','Australia'),
+('10114','Stephen Fleming',20,'1973-04-01','New Zealand'),
+('10115','Mahela Jayawardene',14,'1977-05-27','Sri Lanka'),
+('10116','Ashish Kapoor',5,'1971-10-15','India'),
+('10117','Daniel Vettori',8,'1979-01-27','New Zealand'),
+('10118','Justin Langer',10,'1970-11-21','Australia');
+
+INSERT INTO TitleSponsor VALUES
+('Tata Group','Conglomerate Company','India'),
+('Paytm','Financial Technology Company','India'),
+('Jio','Telecommunications Company','India'),
+('RuPay','Payments Network','India'),
+('Unacademy','Education Technology Company','India'),
+('Byju''s','Education Technology Company','India'),
+('CRED','Financial Services Platform','India'),
+('Acko','Insurance Technology Company','India');
+
+INSERT INTO TeamOwner VALUES
+('GMR Group','Infrastructure and Airports','India'),
+('JSW Sports','Sports Management Company','India'),
+('RPSG Group','Diversified Conglomerate','India'),
+('Adani Sportsline','Sports Franchise Company','India');
+
+INSERT INTO Stadium VALUES
+('Ekana Cricket Stadium','Lucknow','India',50000,1500000),
+('Barsapara Cricket Stadium','Guwahati','India',40000,1200000),
+('Holkar Cricket Stadium','Indore','India',30000,900000),
+('HPCA Stadium','Dharamshala','India',23000,690000),
+('Greenfield International Stadium','Thiruvananthapuram','India',55000,1650000),
+('Shaheed Veer Narayan Singh Stadium','Raipur','India',65000,1950000);
+
+
+-- 2023 expansion data for heavy population (all tables covered)
+
+INSERT INTO Players VALUES
+('00121','Shashank Singh','India','1991-11-21','All-rounder',142.47,'right-arm medium','right-handed'),
+('00122','Ayush Badoni','India','1999-12-03','Batsman',132.65,'right-arm offbreak','right-handed'),
+('00123','Prabhsimran Singh','India','2000-08-10','Wicketkeeper',146.82,NULL,'right-handed'),
+('00124','Arshad Khan','India','1997-12-20','All-rounder',128.44,'left-arm medium-fast','left-handed'),
+('00125','Yudhvir Singh Charak','India','1997-09-13','Bowler',109.31,'right-arm fast-medium','right-handed'),
+('00126','Mohit Rathee','India','1999-01-13','All-rounder',124.92,'right-arm legbreak','right-handed'),
+('00127','Yash Dayal','India','1997-12-13','Bowler',101.18,'left-arm fast-medium','right-handed'),
+('00128','Suyash Sharma','India','2003-05-15','Bowler',97.02,'right-arm legbreak','right-handed'),
+('00129','Rajat Bhatia','India','1989-12-09','All-rounder',117.38,'right-arm medium-fast','right-handed'),
+('00130','Vaibhav Arora','India','1997-12-14','Bowler',95.27,'right-arm fast-medium','right-handed'),
+('00131','Prerak Mankad','India','1994-04-23','All-rounder',129.36,'right-arm offbreak','right-handed'),
+('00132','Dhruv Jurel','India','2001-01-21','Wicketkeeper',141.63,NULL,'right-handed'),
+('00133','Yash Dhull','India','2002-11-11','Batsman',131.25,'right-arm offbreak','right-handed'),
+('00134','Vijaykumar Vyshak','India','1997-01-31','Bowler',98.86,'right-arm fast-medium','right-handed'),
+('00135','Kumar Kartikeya','India','1997-12-26','Bowler',90.73,'left-arm orthodox','right-handed'),
+('00136','Anuj Rawat','India','1999-10-17','Wicketkeeper',132.48,NULL,'left-handed');
+
+INSERT INTO TitleSponsor VALUES
+('BKT Tires','Tyre Manufacturing Company','India'),
+('CEAT','Tyre Manufacturing Company','India'),
+('Angel One','Financial Services Platform','India'),
+('boAt Lifestyle','Consumer Electronics Company','India');
+
+INSERT INTO TeamOwner VALUES
+('KPH Dream Cricket Pvt Ltd','Sports Franchise Company','India'),
+('Capri Global Holdings','Financial Services Company','India');
+
+INSERT INTO HeadCoach VALUES
+('10119','Andy McDonald',9,'1981-06-24','Australia'),
+('10120','Trevor Penney',16,'1968-06-12','South Africa'),
+('10121','Wasim Jaffer',7,'1978-02-16','India'),
+('10122','Brad Haddin',11,'1977-10-23','Australia'),
+('10123','Paras Mhambrey',13,'1972-06-20','India'),
+('10124','Jonathan Trott',8,'1981-04-22','England');
+
+INSERT INTO Umpire VALUES
+('00021','Anil Dandekar',13,'India'),
+('00022','Nitin Pandit',11,'India'),
+('00023','Yeshwant Barde',15,'India'),
+('00024','Ahsan Raza',14,'Pakistan'),
+('00025','Kumar Dharmasena',22,'Sri Lanka'),
+('00026','Joel Wilson',20,'West Indies');
+
+INSERT INTO Teams VALUES
+('LSG','Lucknow Super Giants','RPSG Group'),
+('PBKS','Punjab Kings','KPH Dream Cricket Pvt Ltd');
+
+INSERT INTO Stadium VALUES
+('Maharaja Yadavindra Singh Stadium','Mullanpur','India',38000,1140000),
+('ACA-VDCA Cricket Stadium','Visakhapatnam','India',27000,810000),
+('JSCA International Stadium Complex','Ranchi','India',39000,1170000);
+
+INSERT INTO "Match" VALUES
+('2023001','League','2023-03-31','MA Chidambaram','Chennai','00113'),
+('2023002','League','2023-04-02','Wankhede Stadium','Mumbai','00034'),
+('2023003','League','2023-04-04','Narendra Modi Stadium','Ahmedabad','00112'),
+('2023004','League','2023-04-06','Ekana Cricket Stadium','Lucknow','00123'),
+('2023005','League','2023-04-08','MA Chidambaram','Chennai','00114'),
+('2023006','League','2023-04-10','M.Chinnaswamy Stadium','Banglore','00002'),
+('2023007','League','2023-04-12','Sawai Mansingh Stadium','Jaipur','00068'),
+('2023008','League','2023-04-14','Eden Gardens','Kolkata','00069'),
+('2023011','Semifinal','2023-05-21','Narendra Modi Stadium','Ahmedabad','00034'),
+('2023012','Semifinal','2023-05-23','MA Chidambaram','Chennai','00109'),
+('2023021','Final','2023-05-28','Narendra Modi Stadium','Ahmedabad','00012');
+
+INSERT INTO UmpiredBy VALUES
+('2023001','00021'),('2023001','00022'),('2023001','00003'),
+('2023002','00023'),('2023002','00024'),('2023002','00006'),
+('2023003','00025'),('2023003','00026'),('2023003','00009'),
+('2023004','00021'),('2023004','00024'),('2023004','00011'),
+('2023005','00022'),('2023005','00025'),('2023005','00014'),
+('2023006','00023'),('2023006','00026'),('2023006','00017'),
+('2023007','00024'),('2023007','00021'),('2023007','00008'),
+('2023008','00025'),('2023008','00022'),('2023008','00018'),
+('2023011','00026'),('2023011','00023'),('2023011','00015'),
+('2023012','00024'),('2023012','00025'),('2023012','00019'),
+('2023021','00021'),('2023021','00026'),('2023021','00016');
+
+INSERT INTO IPL VALUES
+(2023,'Tata Group','00109','CSK');
+
+INSERT INTO TeamDetails VALUES
+('CSK',2023,'00012','10114','Tata Group',910000000),
+('MI',2023,'00034','10115','Jio',960000000),
+('RCB',2023,'00023','10117','CRED',940000000),
+('KKR',2023,'00071','10101','Acko',780000000),
+('RR',2023,'00060','10112','BKT Tires',620000000),
+('GT',2023,'00001','10106','CEAT',700000000),
+('LSG',2023,'00073','10118','Angel One',580000000),
+('PBKS',2023,'00091','10120','boAt Lifestyle',540000000);
+
+INSERT INTO YearWisePlayerDetails VALUES
+('00012',2023,'CSK',NULL,289,NULL,NULL,129,180000000,TRUE),
+('00109',2023,'CSK',NULL,625,NULL,NULL,92,160000000,FALSE),
+('00104',2023,'CSK',17,34,4,22,15,80000000,TRUE),
+('00113',2023,'CSK',3,418,2,26,52,95000000,FALSE),
+('00034',2023,'MI',NULL,332,NULL,NULL,98,175000000,FALSE),
+('00114',2023,'MI',NULL,343,NULL,NULL,84,120000000,FALSE),
+('00107',2023,'MI',14,23,3,28,11,90000000,TRUE),
+('00116',2023,'MI',11,41,3,19,18,70000000,TRUE),
+('00023',2023,'RCB',NULL,639,NULL,NULL,101,190000000,FALSE),
+('00026',2023,'RCB',3,400,1,31,77,170000000,FALSE),
+('00080',2023,'RCB',21,26,5,27,13,130000000,TRUE),
+('00030',2023,'RCB',19,14,4,21,8,140000000,TRUE),
+('00071',2023,'KKR',NULL,351,NULL,NULL,85,150000000,FALSE),
+('00069',2023,'KKR',NULL,474,NULL,NULL,67,110000000,FALSE),
+('00110',2023,'KKR',NULL,227,NULL,NULL,81,90000000,FALSE),
+('00108',2023,'KKR',10,19,3,24,9,65000000,TRUE),
+('00060',2023,'RR',NULL,362,NULL,NULL,71,150000000,FALSE),
+('00068',2023,'RR',NULL,625,NULL,NULL,124,140000000,FALSE),
+('00062',2023,'RR',15,21,4,26,10,115000000,TRUE),
+('00077',2023,'RR',14,17,3,29,7,85000000,TRUE),
+('00001',2023,'GT',4,346,2,33,66,170000000,FALSE),
+('00112',2023,'GT',NULL,396,NULL,NULL,96,90000000,FALSE),
+('00002',2023,'GT',25,48,4,20,28,180000000,TRUE),
+('00103',2023,'GT',16,11,3,27,6,100000000,TRUE),
+('00073',2023,'LSG',NULL,414,NULL,NULL,88,165000000,FALSE),
+('00100',2023,'LSG',NULL,358,NULL,NULL,72,160000000,FALSE),
+('00099',2023,'LSG',5,408,2,31,89,125000000,FALSE),
+('00106',2023,'LSG',13,12,3,25,5,80000000,TRUE),
+('00091',2023,'PBKS',NULL,373,NULL,NULL,99,140000000,FALSE),
+('00123',2023,'PBKS',NULL,358,NULL,NULL,103,85000000,FALSE),
+('00089',2023,'PBKS',13,276,3,32,55,175000000,FALSE),
+('00070',2023,'PBKS',17,18,4,19,10,95000000,TRUE);
+
+INSERT INTO Played VALUES
+('2023001','CSK',176,18,8,6,'1'),
+('2023001','RCB',160,14,7,8,'0'),
+('2023002','MI',187,17,10,5,'1'),
+('2023002','KKR',174,15,9,8,'0'),
+('2023003','GT',182,16,9,6,'1'),
+('2023003','RR',175,14,8,8,'0'),
+('2023004','LSG',168,13,8,9,'0'),
+('2023004','PBKS',170,15,7,6,'1'),
+('2023005','CSK',189,16,11,6,'0'),
+('2023005','MI',190,18,9,5,'1'),
+('2023006','RCB',171,15,8,8,'0'),
+('2023006','GT',173,14,9,6,'1'),
+('2023007','RR',199,19,9,5,'1'),
+('2023007','LSG',183,14,10,8,'0'),
+('2023008','KKR',186,17,8,7,'1'),
+('2023008','PBKS',178,16,7,9,'0'),
+('2023011','GT',196,18,10,7,'0'),
+('2023011','MI',198,20,9,5,'1'),
+('2023012','CSK',181,15,10,6,'1'),
+('2023012','KKR',169,14,8,8,'0'),
+('2023021','CSK',171,14,9,6,'1'),
+('2023021','MI',165,13,8,8,'0');
+
+
 
